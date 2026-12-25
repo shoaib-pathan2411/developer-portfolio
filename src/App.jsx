@@ -1,4 +1,4 @@
-
+// Trigger fresh Vercel deployment
 import { BrowserRouter, Routes, Route, NavLink } from 'react-router-dom'
 
 import Home from './pages/Home'
