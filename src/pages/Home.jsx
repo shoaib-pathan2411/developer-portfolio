@@ -52,7 +52,7 @@ function Home() {
           </Link>
 
           <a
-            href="/Shoaib_Python_Dev_CV_2026-12-24.pdf"
+            href="/Shoaib_Python_CV_Resume_2026-12-25.pdf"
             download="Shoaib_Pathan_Resume.pdf"
             className="hero-button"
           >
